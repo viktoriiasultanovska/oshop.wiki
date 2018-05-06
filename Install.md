@@ -1,3 +1,3 @@
 Welcome to the oshop wiki!
 
-npm install -save firebase angularfire2
+npm install -save firebase angularfire2 bootstrap
