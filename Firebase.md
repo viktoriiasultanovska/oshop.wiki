@@ -1,3 +1,3 @@
-$ npm install g firebase-tools
+$ npm install --global firebase-tools
 
 $ firebase login
